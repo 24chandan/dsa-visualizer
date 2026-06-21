@@ -1,4 +1,3 @@
-import App from './App.jsx'
 import { useState, useEffect, useRef, useCallback } from "react";
 
 const C = {

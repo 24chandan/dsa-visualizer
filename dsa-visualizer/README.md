@@ -1,16 +1,66 @@
-# React + Vite
+# DSA Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive visualization tool for learning Data Structure and Algorithms (DSA). This application provides real-time visualization of various sorting algorithms with detailed metrics.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **5 Sorting Algorithms**: Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, Quick Sort
+- **Real-time Visualization**: Watch algorithms sort arrays step-by-step
+- **Interactive Controls**: Adjust array size and sorting speed
+- **Performance Metrics**: Track comparisons, swaps, and time complexity
+- **Dark Theme UI**: Modern, easy-on-the-eyes interface
+- **Color-coded States**: Visual indicators for comparing, swapping, and sorted elements
 
-## React Compiler
+## Algorithms Included
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Algorithm | Average | Best | Worst | Space |
+|-----------|---------|------|-------|-------|
+| Bubble Sort | O(n²) | O(n) | O(n²) | O(1) |
+| Selection Sort | O(n²) | O(n²) | O(n²) | O(1) |
+| Insertion Sort | O(n²) | O(n) | O(n²) | O(1) |
+| Merge Sort | O(n log n) | O(n log n) | O(n log n) | O(n) |
+| Quick Sort | O(n log n) | O(n log n) | O(n²) | O(log n) |
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+cd dsa-visualizer
+
+pm install
+
+### Development
+
+
+pm run dev
+
+### Build for Production
+
+
+pm run build
+
+## Usage
+
+1. **Select an Algorithm**: Click on any algorithm tab
+2. **Adjust Parameters**: Use sliders to change array size (10-100) and speed
+3. **Start Sorting**: Click the SORT button
+4. **Stop**: Click STOP to interrupt
+
+## Project Structure
+
+src/DSAVisualizer.jsx - Main visualizer component
+src/App.jsx - App component
+package.json - Dependencies
+
+## Technologies Used
+
+- React, Vite, JavaScript ES6+, CSS
+
+## Created By
+
+Devendra Singh - B.Tech CS 2026
